@@ -13,5 +13,6 @@ Solutions made in Typescript with Bun runtime
 | 7 - `10 001st Prime`              | 1.77ms  |
 | 8 - `Largest Product in a Series` | 0.15ms  |
 | 9 - `Special Pythagorean Triplet` | 0.88ms  |
+| 10 - `Summation of Primes`        | 54.38ms |
 
 Times are based of few manuall runs on M1 (2020) processor
