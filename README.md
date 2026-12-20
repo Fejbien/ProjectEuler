@@ -2,6 +2,7 @@
 
 Solutions made in Typescript with Bun runtime
 
-| Problem                   | Time   |
-| ------------------------- | ------ |
-| 1 - `Multiples of 3 or 5` | 0.05ms |
+| Problem                      | Time   |
+| ---------------------------- | ------ |
+| 1 - `Multiples of 3 or 5`    | 0.05ms |
+| 2 - `Even Fibonacci Numbers` | 0.04ms |
