@@ -9,3 +9,4 @@ Solutions made in Typescript with Bun runtime
 | 3 - `Largest Prime Factor`       | 0.15ms  |
 | 4 - `Largest Palindrome Product` | 0.35ms  |
 | 5 - `Smallest Multiple`          | 20.40ms |
+| 6 - `Sum Square Difference`      | 0.02ms  |
