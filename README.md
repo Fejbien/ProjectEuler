@@ -6,3 +6,4 @@ Solutions made in Typescript with Bun runtime
 | ---------------------------- | ------ |
 | 1 - `Multiples of 3 or 5`    | 0.05ms |
 | 2 - `Even Fibonacci Numbers` | 0.04ms |
+| 3 - `Largest Prime Factor`   | 0.15ms |
