@@ -1,6 +1,6 @@
 import { time } from '../bench';
 
-function solve() {
+export function solve() {
     const searchedNth = 10_001;
     let nth = searchedNth - 1;
 
@@ -23,4 +23,6 @@ function solve() {
     return i;
 }
 
-console.log(time(solve));
+if (import.meta.main) {
+    console.log(time(solve));
+}

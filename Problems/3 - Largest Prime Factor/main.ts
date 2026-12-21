@@ -1,6 +1,6 @@
 import { time } from '../bench';
 
-function solve() {
+export function solve() {
     let target: number = 600851475143;
 
     if (target < 2) return -1;
@@ -28,4 +28,6 @@ function solve() {
     return lf;
 }
 
-console.log(time(solve));
+if (import.meta.main) {
+    console.log(time(solve));
+}

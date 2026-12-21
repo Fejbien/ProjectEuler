@@ -1,6 +1,6 @@
 import { time } from '../bench';
 
-function solve() {
+export function solve() {
     const limit: number = 2_000_000;
     function isPrime(n: number): boolean {
         if (n <= 1) return false;
@@ -17,4 +17,6 @@ function solve() {
     return sum;
 }
 
-console.log(time(solve));
+if (import.meta.main) {
+    console.log(time(solve));
+}

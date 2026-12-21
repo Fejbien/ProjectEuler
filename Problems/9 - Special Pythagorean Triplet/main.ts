@@ -1,6 +1,6 @@
 import { time } from '../bench';
 
-function solve() {
+export function solve() {
     const n: number = 1000;
     const check = (a: number, b: number, c: number): boolean =>
         a * a + b * b === c * c;
@@ -17,4 +17,6 @@ function solve() {
     return -1;
 }
 
-console.log(time(solve));
+if (import.meta.main) {
+    console.log(time(solve));
+}

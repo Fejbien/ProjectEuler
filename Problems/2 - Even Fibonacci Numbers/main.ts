@@ -1,6 +1,6 @@
 import { time } from '../bench';
 
-function solve() {
+export function solve() {
     const limit: number = 4_000_000;
     const fib: number[] = [1, 1];
     let counter: number = 0;
@@ -20,4 +20,6 @@ function solve() {
     return sum;
 }
 
-console.log(time(solve));
+if (import.meta.main) {
+    console.log(time(solve));
+}

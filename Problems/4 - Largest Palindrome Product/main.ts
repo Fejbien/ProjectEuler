@@ -1,6 +1,6 @@
 import { time } from '../bench';
 
-function solve() {
+export function solve() {
     const check = (num: number): boolean => {
         let s = Math.abs(num).toString();
         for (let i = 0; i < s.length / 2; i++) {
@@ -19,4 +19,6 @@ function solve() {
     return -1;
 }
 
-console.log(time(solve));
+if (import.meta.main) {
+    console.log(time(solve));
+}

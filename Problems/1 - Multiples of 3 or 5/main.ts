@@ -1,6 +1,6 @@
 import { time } from '../bench';
 
-function solve() {
+export function solve() {
     const limit: number = 1000;
     let sum: number = 0;
     for (let i: number = 3; i < limit; i += 3) {
@@ -15,4 +15,6 @@ function solve() {
     return sum;
 }
 
-console.log(time(solve));
+if (import.meta.main) {
+    console.log(time(solve));
+}
