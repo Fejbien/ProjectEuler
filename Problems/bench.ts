@@ -57,15 +57,21 @@ if (import.meta.main) {
     const runs = Number(process.env.RUNS ?? 50);
     const warmup = Number(process.env.WARMUP ?? 10);
     const problemsDir = import.meta.dir;
+    const only = Bun.argv[2];
 
     const entries = await readdir(problemsDir, { withFileTypes: true });
     const folders = entries
-        .filter((e) => e.isDirectory())
+        .filter((e) => e.isDirectory() && e.name !== 'template')
         .map((e) => e.name)
-        .sort((a, b) => Number.parseInt(a, 10) - Number.parseInt(b, 10));
+        .filter((name) => !only || Number(name.split(' ')[0]) === Number(only))
+        .sort((a, b) => {
+            const diff = Number(a.split(' ')[0]) - Number(b.split(' ')[0]);
+            return diff !== 0 ? diff : a.localeCompare(b);
+        });
 
     const rows = [];
     for (const folder of folders) {
+        if (folder === 'template') continue;
         const mod = await import(join(problemsDir, folder, 'main.ts'));
         if (typeof mod.solve !== 'function') continue;
 
