@@ -30,6 +30,7 @@ Solutions made in Typescript with Bun runtime, without any AI
 | 24 - `Lexicographic Permutations`         | 657.73ms | 691.17ms | 801.42ms | 2783915460   |
 | 25 - `1000-digit Fibonacci Number`        | 16.37ms  | 16.68ms  | 17.95ms  | 4782         |
 | 26 - `Reciprocal Cycles`                  | 2.68ms   | 3.01ms   | 3.94ms   | 983          |
+| 27 - `Quadratic Primes`                   | 12.59ms  | 12.72ms  | 13.00ms  | -59231       |
 | 28 - `Number Spiral Diagonals`            | 7.3µs    | 7.4µs    | 8.3µs    | 669171001    |
 | 29 - `Distinct Powers`                    | 1.17ms   | 1.57ms   | 2.12ms   | 9183         |
 | 67 - `Maximum Path Sum II`                | 251.5µs  | 343.5µs  | 880.4µs  | 7273         |
