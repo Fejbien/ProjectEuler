@@ -19,3 +19,12 @@ export function isPrime(n: number): boolean {
 
     return true;
 }
+
+export function numberToDigits(n: number): number[] {
+    const res: number[] = [];
+    while (n !== 0) {
+        res.push(n % 10);
+        n = Math.floor(n / 10);
+    }
+    return res;
+}
