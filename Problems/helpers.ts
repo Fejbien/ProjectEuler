@@ -20,6 +20,14 @@ export function isPrime(n: number): boolean {
     return true;
 }
 
+export function factorial(n: number): number {
+    if (n < 1) return 1;
+    let res: number = 1;
+    for (let i: number = 2; i <= n; i++) res *= i;
+
+    return res;
+}
+
 export function numberToDigits(n: number): number[] {
     const res: number[] = [];
     while (n !== 0) {
