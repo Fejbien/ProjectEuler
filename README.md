@@ -1,5 +1,8 @@
 # Project euler catalogue
 
+![Project euler profile card](https://projecteuler.net/profile/Fejbien.png)
+
+
 Solutions made in Typescript with Bun runtime, without any AI
 
 | Problem                                   | Min      | Avg      | Max      | Result       |
