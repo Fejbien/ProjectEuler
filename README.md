@@ -2,6 +2,9 @@
 
 ![Project euler profile card](https://projecteuler.net/profile/Fejbien.png)
 
+Friend key:
+`1709103_cMR2t0mMk7RZZDXWP4hM4NldmysHYjTq`
+
 
 Solutions made in Typescript with Bun runtime, without any AI
 
