@@ -40,6 +40,7 @@ Solutions made in Typescript with Bun runtime, without any AI
 | 29 - `Distinct Powers`                    | 1.17ms   | 1.57ms   | 2.12ms   | 9183         |
 | 30 - `Digit Fifth Powers`                 | 17.15ms  | 17.59ms  | 19.38ms  | 443839       |
 | 31 - `Coin Sums`                          | 28.78ms  | 30.30ms  | 34.45ms  | 73682        |
+| 32 - `Pandigital Products`                | 10.42ms  | 12.37ms  | 13.73ms  | 45228        |
 | 34 - `Digit Factorials`                   | 153.29ms | 157.80ms | 168.39ms | 40730        |
 | 67 - `Maximum Path Sum II`                | 251.5µs  | 343.5µs  | 880.4µs  | 7273         |
 
